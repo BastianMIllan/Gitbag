@@ -3,7 +3,7 @@ import Link from "next/link";
 import WalletProvider from "./wallet/wallets";
 import AccountButton from "./wallet/account-button";
 import "./globals.css";
-import TabBar, { TopNav } from "./tab-bar";
+import TabBar, { SoonToast, TopNav } from "./tab-bar";
 import { HideToast } from "./hidden-devs";
 import { IconSearch } from "./icons";
 import { AppLogo, GithubMark, XMark } from "./brands";
@@ -61,6 +61,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </header>
         <main className="screen">{children}</main>
         <TabBar />
+        <SoonToast />
         <HideToast />
         <ChatWidget />
         <PullRefresh />

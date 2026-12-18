@@ -1460,7 +1460,7 @@ html, body { overflow-x: clip; }
 .acct-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 8px 0 4px; border-top: 1px solid var(--border-muted); margin-top: 4px; }
 .acct-actions button { height: 34px; border: 1px solid var(--border); border-radius: 8px; background: var(--inset); color: var(--fg); font: 500 13px var(--font); cursor: pointer; }
 .acct-actions button:hover { border-color: var(--muted); }
-.acct-link, .acct-out { display: block; padding: 9px 8px; border-radius: 8px; border: 0; background: none; text-align: left; color: var(--fg); font: 500 14px var(--font); text-decoration: none; cursor: pointer; }
+.acct-link, .acct-out { display: block; width: 100%; padding: 9px 8px; border-radius: 8px; border: 0; background: none; text-align: left; color: var(--fg); font: 500 14px var(--font); text-decoration: none; cursor: pointer; }
 .acct-link:hover, .acct-out:hover { background: rgba(255,255,255,.05); }
 .acct-out { color: #f85149; }
 @media (max-width: 640px) { .acct-addr { display: none; } .acct-menu { position: fixed; left: 8px; right: 8px; top: 56px; width: auto; } }
@@ -1923,3 +1923,16 @@ html, body, * { scrollbar-width: none; }
 .soon-page .card.soon p { max-width: 440px; }
 .soon-points { list-style: none; padding: 0; margin: 4px 0 6px; display: grid; gap: 6px; font-size: 14px; }
 .soon-points li::before { content: "✓"; color: var(--hl); font-weight: 700; margin-right: 8px; }
+
+/* Launch and Portfolio buttons: not open yet, they show a Coming soon note instead of a page. */
+button.tab { background: transparent; border: 0; font-family: inherit; cursor: pointer; padding: 0; }
+.topnav-soon { display: none; }
+@media (min-width: 1024px) {
+  .topnav-soon {
+    display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 6px;
+    background: transparent; border: 0; color: var(--muted); font: 500 15px/1.5 var(--font); cursor: pointer;
+  }
+  .topnav-soon:hover { color: var(--fg); background: var(--subtle); }
+}
+.soon-toast { z-index: 60; padding: 10px 16px; }
+.soon-toast b { color: var(--hl); }

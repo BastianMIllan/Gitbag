@@ -1,7 +1,6 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
 import CopyButton from "../copy-button";
 import { useAppWallets, type AppWallet } from "../wallet/wallets";
 import { getHoldings, getQuote, LAMPORTS, runTrade, toUnits, TRADE_FEE_PCT, type Holding, type Quote } from "./pump";
@@ -265,8 +264,7 @@ function TradeUI({
                 <CopyButton text={wallet.address} label={`${wallet.address.slice(0, 4)}…${wallet.address.slice(-4)}`} inline />
               </>
             )}
-            <Link className="tp-out" href="/portfolio">Wallets</Link>
-            <button className="tp-out" onClick={onLogout}>Log out</button>
+                        <button className="tp-out" onClick={onLogout}>Log out</button>
           </div>
         </div>
       )}

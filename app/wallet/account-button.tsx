@@ -1,8 +1,8 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useAppWallets } from "./wallets";
+import { comingSoon } from "../tab-bar";
 import CopyButton from "../copy-button";
 
 /** Top bar: "Log in" when signed out; signed in, the total SOL across your wallets and a menu. */
@@ -70,7 +70,7 @@ export default function AccountButton() {
             <button onClick={() => { setOpen(false); void w.createWallet(); }}>New wallet</button>
             <button onClick={() => { setOpen(false); w.connect(); }}>Import wallet</button>
           </div>
-          <Link href="/portfolio" className="acct-link" onClick={() => setOpen(false)}>Portfolio →</Link>
+          <button type="button" className="acct-link" onClick={() => { setOpen(false); comingSoon("Portfolio"); }}>Portfolio →</button>
           <button className="acct-out" onClick={() => { setOpen(false); w.logout(); }}>Log out</button>
         </div>
       )}
