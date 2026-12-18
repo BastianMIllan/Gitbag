@@ -13,6 +13,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square&logo=typescript&logoColor=white)
 ![Solana](https://img.shields.io/badge/Solana-mainnet-9945ff?style=flat-square&logo=solana&logoColor=white)
 ![pump.fun](https://img.shields.io/badge/pump.fun-%2B%20PumpSwap-3fd88a?style=flat-square)
+![License](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat-square)
 
 <br />
 
@@ -158,4 +159,4 @@ GitBag shows public on-chain and GitHub data. Nothing here is financial advice. 
 
 ## License
 
-Copyright © 2026 GitBag. All rights reserved. See [LICENSE](LICENSE).
+Licensed under the [Apache License 2.0](LICENSE). Copyright 2026 GitBag.
