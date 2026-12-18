@@ -1,0 +1,9 @@
+# Files the Vercel CLI must never upload. Secrets stay in Vercel's environment variables.
+.env*
+!.env.example
+.vercel
+.claude
+scripts
+node_modules
+.next
+*.tsbuildinfo

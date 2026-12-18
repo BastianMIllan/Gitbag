@@ -1,0 +1,25 @@
+# Dependencies and builds
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets: never commit
+.env*
+!.env.example
+
+# Local tooling
+.vercel
+.claude
+scripts
+AGENTS.md
+PITCH.md
+docs/gmgn-portfolio-reference.png
+
+# OS and editors
+.DS_Store
+Thumbs.db
+*.log
+.vscode
+.idea
