@@ -30,16 +30,16 @@ When that developer **claims** the money, it's a signal: the dev knows the coin 
 
 ## Features
 
-| | |
+| Feature | What it does |
 | --- | --- |
-| ⚡ **Live claims** | Every GitHub fee claim as it lands: who claimed, how much, from which coins, and the repo behind it. |
-| 🪙 **Claimed from** | Each claim broken down by coin, so you see exactly which coin paid the dev, highlighted in gold. |
-| 🎯 **Hunt** | Every GitHub fee vault on Solana, scored by how likely the dev is to claim next. Tabs for just launched, rising, biggest pots, hot coins, strong GitHubs and repeat claimers. |
-| 📈 **Repo signal** | Stars, forks, followers and code activity condensed into one bull bar per coin. |
-| 🏆 **Top devs** | Leaderboards of all-time earners and recent claimers. |
-| 📊 **Coin pages** | Live candlestick chart, market cap, volume, holders, swaps, and the dev the coin pays. |
-| 💱 **Built-in trading** | Buy and sell straight on pump.fun's bonding curve or on PumpSwap after graduation. Wallets by Privy; no extension needed. |
-| 📱 **Mobile first** | Designed for the phone: bottom tab bar, pull to refresh, one-thumb Buy/Sell, installable to the home screen. |
+| **Live claims** | Every GitHub fee claim as it lands: who claimed, how much, from which coins, and the repo behind it. |
+| **Claimed from** | Each claim broken down by coin, so you see exactly which coin paid the dev, highlighted in gold. |
+| **Hunt** | Every GitHub fee vault on Solana, scored by how likely the dev is to claim next. Tabs for just launched, rising, biggest pots, hot coins, strong GitHubs and repeat claimers. |
+| **Repo signal** | Stars, forks, followers and code activity condensed into one bull bar per coin. |
+| **Top devs** | Leaderboards of all-time earners and recent claimers. |
+| **Coin pages** | Live candlestick chart, market cap, volume, holders, swaps, and the dev the coin pays. |
+| **Built-in trading** | Buy and sell straight on pump.fun's bonding curve or on PumpSwap after graduation. Wallets by Privy; no extension needed. |
+| **Mobile first** | Designed for the phone: bottom tab bar, pull to refresh, one-thumb Buy/Sell, installable to the home screen. |
 
 ## Screenshots
 

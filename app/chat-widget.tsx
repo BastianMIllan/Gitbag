@@ -136,7 +136,7 @@ export default function ChatWidget() {
         </button>
       </header>
       <div className="chat-list" ref={list}>
-        {msgs.length === 0 && <p className="chat-empty">No messages yet. Say hi 👋</p>}
+        {msgs.length === 0 && <p className="chat-empty">No messages yet. Say hi.</p>}
         {msgs.map((m) => (
           <div key={m.id} className={`chat-msg${m.name === name ? " me" : ""}`}>
             <span className="chat-meta"><b>{m.name}</b> {hhmm(m.at)}</span>
