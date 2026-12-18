@@ -79,7 +79,7 @@ export default function WalletProvider({ children }: { children: React.ReactNode
       appId={APP_ID}
       config={{
         appearance: { theme: "dark", accentColor: "#3fb950", walletChainType: "solana-only" },
-        loginMethods: ["email", "google", "twitter", "wallet"],
+        loginMethods: ["github", "email", "google", "twitter", "wallet"],
         // Like GMGN and Fomo: whatever you log in with (Phantom, email, Google, X), you trade from a
         // fresh wallet made for you. The wallet you logged in with only proves who you are.
         embeddedWallets: { solana: { createOnLogin: "all-users" }, ethereum: { createOnLogin: "off" }, showWalletUIs: false },
