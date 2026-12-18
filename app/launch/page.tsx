@@ -3,7 +3,7 @@ import ComingSoon from "../coming-soon";
 import { IconRocket } from "../icons";
 
 export const metadata: Metadata = {
-  title: "Launch · Coming soon",
+  title: "Launch · GitBag",
   description: "Launch a pump.fun coin whose creator fees go to a GitHub developer, forever. Coming soon to GitBag.",
 };
 

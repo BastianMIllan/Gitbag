@@ -13,8 +13,8 @@ import PullRefresh from "./pull-refresh";
 import { REPO_URL, X_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "GitBag — live GitHub dev fee claims on pump.fun",
-  description: "See the moment a developer claims the creator fees from coins launched on their GitHub.",
+  title: "GitBag · Track GitHub Developer Fees on Solana",
+  description: "Real-time tracking of GitHub developers claiming pump.fun creator fees on Solana. Find the devs most likely to claim next and trade their coins in one place.",
   applicationName: "GitBag",
   appleWebApp: { capable: true, title: "GitBag", statusBarStyle: "black-translucent" },
   formatDetection: { telephone: false },

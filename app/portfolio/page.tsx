@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ComingSoon from "../coming-soon";
 import { IconWallet } from "../icons";
 
-export const metadata: Metadata = { title: "Portfolio · Coming soon" };
+export const metadata: Metadata = { title: "Portfolio · GitBag" };
 
 // The portfolio is built (./portfolio.tsx) and switched off until release.
 export default function PortfolioPage() {

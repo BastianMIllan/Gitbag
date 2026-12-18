@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "GitBag",
     short_name: "GitBag",
-    description: "Live GitHub dev fee claims on pump.fun",
+    description: "Real-time tracking of GitHub developer fee claims on Solana",
     start_url: "/",
     display: "standalone",
     background_color: "#0d1117",
