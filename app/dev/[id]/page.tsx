@@ -10,6 +10,12 @@ import { CoinCard } from "../../coin-card";
 import RepoSignal from "../../repo-signal";
 import { HideToggle } from "../../hidden-devs";
 import { hiddenDevIds } from "@/lib/hidden";
+
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  const login = (await githubLookup(id).catch(() => null))?.user?.login;
+  return { title: login ? `${login} · GitBag` : "Dev · GitBag" };
+}
 import { GithubMark, XMark } from "../../brands";
 import { WithRail } from "../../side-rail";
 import {

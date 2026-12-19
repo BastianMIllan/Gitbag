@@ -1936,3 +1936,18 @@ button.tab { background: transparent; border: 0; font-family: inherit; cursor: p
 }
 .soon-toast { z-index: 60; padding: 10px 16px; }
 .soon-toast b { color: var(--hl); }
+
+/* New claim popup, top center, on pages without the live claims list. */
+.claim-pop {
+  position: fixed; z-index: 70; top: calc(env(safe-area-inset-top) + 64px); left: 50%; transform: translateX(-50%);
+  display: flex; align-items: center; gap: 4px; max-width: calc(100vw - 24px);
+  background: var(--overlay); border: 1px solid var(--hl-line); border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(1, 4, 9, 0.7); animation: claim-pop-in 0.22s ease-out;
+}
+.claim-pop-in { display: flex; align-items: center; gap: 10px; padding: 8px 6px 8px 10px; color: var(--fg); text-decoration: none; min-width: 0; font-size: 14px; }
+.claim-pop-in img { border-radius: 50%; flex: none; }
+.claim-pop-in > span:first-of-type { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.claim-pop-in.first { color: var(--hl); }
+.claim-pop-amt { color: #3fb950; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.claim-pop-x { background: transparent; border: 0; color: var(--muted); font-size: 18px; line-height: 1; cursor: pointer; padding: 6px 10px 6px 4px; }
+@keyframes claim-pop-in { from { opacity: 0; transform: translate(-50%, -8px); } to { opacity: 1; transform: translate(-50%, 0); } }

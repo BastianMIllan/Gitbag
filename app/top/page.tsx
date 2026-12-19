@@ -1,3 +1,5 @@
+export const metadata = { title: "Top devs · GitBag" };
+
 import Link from "next/link";
 import { PLATFORM_GITHUB, type Claim } from "@/lib/pump";
 import { cachedClaims } from "@/lib/claims";

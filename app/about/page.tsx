@@ -1,3 +1,5 @@
+export const metadata = { title: "How it works · GitBag" };
+
 export default function About() {
   return (
     <div className="about">

@@ -4,11 +4,11 @@ import WalletProvider from "./wallet/wallets";
 import AccountButton from "./wallet/account-button";
 import "./globals.css";
 import TabBar, { SoonToast, TopNav } from "./tab-bar";
+import ClaimPopup from "./claim-popup";
 import { HideToast } from "./hidden-devs";
 import { IconSearch } from "./icons";
 import { AppLogo, GithubMark, XMark } from "./brands";
 import { SoundToggle } from "./claim-sound";
-import ChatWidget from "./chat-widget";
 import PullRefresh from "./pull-refresh";
 import { REPO_URL, X_URL } from "@/lib/site";
 
@@ -62,8 +62,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="screen">{children}</main>
         <TabBar />
         <SoonToast />
+        <ClaimPopup />
         <HideToast />
-        <ChatWidget />
         <PullRefresh />
         </WalletProvider>
       </body>
